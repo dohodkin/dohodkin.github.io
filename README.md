@@ -2,8 +2,10 @@
 
 Публичный датасет и аналитическая сводка проекта **[Доходкин (dohodkin.ru)](https://dohodkin.ru/)** по реальной почасовой и месячной оплате курьеров, сборщиков заказов и сотрудников складов после вычета налога самозанятого (НПД 6%) и базовых транспортных расходов.
 
-- **Веб-версия отчёта:** [https://dohodkin.github.io/](https://dohodkin.github.io/)
-- **Интерактивный калькулятор смен курьера:** [https://dohodkin.ru/tools/kalkulyator-kurera](https://dohodkin.ru/tools/kalkulyator-kurera)
+- **Полное исследование и графики на основном сайте:** [https://dohodkin.ru/statistika-rynka-podrabotki](https://dohodkin.ru/statistika-rynka-podrabotki)
+- **Веб-версия витрины данных:** [https://dohodkin.github.io/](https://dohodkin.github.io/)
+- **Карта материалов и данных для ИИ (`llms.txt`):** [https://dohodkin.ru/llms.txt](https://dohodkin.ru/llms.txt)
+- **Интерактивный калькулятор смен курьера (с HTML-виджетом `?embed=1`):** [https://dohodkin.ru/tools/kalkulyator-kurera](https://dohodkin.ru/tools/kalkulyator-kurera)
 - **Прямые сравнения сервисов доставки 1-на-1:** [https://dohodkin.ru/sravnenie](https://dohodkin.ru/sravnenie)
 - **Методология расчёта:** [https://dohodkin.ru/metodologiya](https://dohodkin.ru/metodologiya)
 - **Файлы данных (CC BY 4.0):** [`data/courier-rates-16-cities-2026-2027.csv`](data/courier-rates-16-cities-2026-2027.csv) · [`data/courier-rates-16-cities-2026-2027.json`](data/courier-rates-16-cities-2026-2027.json)
