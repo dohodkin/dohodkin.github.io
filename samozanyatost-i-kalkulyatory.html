@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Самозанятость (НПД 4%/6%), удалённая подработка и встраиваемые калькуляторы — Доходкин Open Data</title>
+  <meta name="description" content="Расчёт налога самозанятого НПД 4% и 6% с вычетом 10 000 ₽, проверка удалённой подработки без вложений и бесплатные embed-виджеты калькуляторов Доходкина.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="canonical" href="https://dohodkin.github.io/samozanyatost-i-kalkulyatory.html">
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; --accent:#1d4ed8; --border:#e2e8f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:40px 20px 72px; }
+    header { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:32px; margin-bottom:28px; }
+    nav.topnav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }
+    nav.topnav a { font-size:13px; font-weight:600; padding:6px 12px; border-radius:999px; background:#eff6ff; color:var(--accent); border:1px solid #bfdbfe; }
+    nav.topnav a.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .badge { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:#dbeafe; padding:4px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { margin:0 0 12px; font-size:clamp(24px,3.2vw,34px); line-height:1.25; }
+    h2 { margin:32px 0 14px; font-size:22px; }
+    p { margin:0 0 14px; color:var(--muted); }
+    a { color:var(--accent); text-decoration:none; font-weight:500; }
+    a:hover { text-decoration:underline; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:10px; font-size:14px; font-weight:600; border:1px solid var(--border); background:#fff; color:var(--text); }
+    .btn-primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); border-radius:16px; }
+    table { width:100%; border-collapse:collapse; min-width:680px; }
+    th, td { text-align:left; padding:14px 16px; border-bottom:1px solid var(--border); vertical-align:top; font-size:14px; }
+    th { background:#f1f5f9; font-weight:600; color:#1e293b; }
+    tr:last-child td { border-bottom:none; }
+    .tier, .sub { display:block; font-size:12px; color:#64748b; font-weight:400; margin-top:2px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:16px; }
+    .card ul { margin:0; padding-left:18px; color:var(--muted); font-size:14px; }
+    .card li { margin-bottom:7px; }
+    pre { background:#0f172a; color:#e2e8f0; padding:14px 16px; border-radius:12px; overflow-x:auto; font-size:13px; }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--border); font-size:13px; color:#64748b; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <nav class="topnav" aria-label="Разделы открытых данных"><a href="/" class="">Индекс 16 городов</a><a href="/warehouses-and-pvz.html" class="">Склады, дарксторы и ПВЗ</a><a href="/taksi-avto-vahta.html" class="">Такси, авто и вахта</a><a href="/samozanyatost-i-kalkulyatory.html" class="active">НПД 4%/6% и калькуляторы</a></nav>
+      <span class="badge">Налоги НПД 422-ФЗ · Embed-виджеты · Удалёнка</span>
+      <h1>Налог самозанятого (НПД 4% и 6%), удалённая работа и бесплатные виджеты расчёта</h1>
+      <p>Справочник по налогообложению самозанятых исполнителей, удалённым профессиям из дома и открытым HTML-виджетам калькуляторов <a href="https://dohodkin.ru/tools">dohodkin.ru/tools</a> для региональных СМИ и блогов.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://dohodkin.ru/tools/nalog-samozanyatogo">Калькулятор НПД 4% и 6% →</a>
+        <a class="btn" href="https://dohodkin.ru/tools">Все 8 калькуляторов</a>
+        <a class="btn" href="https://dohodkin.ru/servisy-dlya-partnerov">Сервисы для самозанятых</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Самозанятость (НПД) и документы для старта</h3>
+        <ul>
+          <li><a href="https://dohodkin.ru/blog/kak-oformit-samozanyatost-poshagovaya-instrukciya-2026">Как стать самозанятым за 10 минут: инструкция, ставки 4%/6% и вычет 10 000 ₽</a></li>
+          <li><a href="https://dohodkin.ru/instrumenty/t-bank">Т-Банк для самозанятых: регистрация НПД и авточеки</a></li>
+          <li><a href="https://dohodkin.ru/instrumenty/inssmart">InsSmart (Инссмарт): онлайн-сервис страхования и подработки</a></li>
+          <li><a href="https://dohodkin.ru/blog/medknizhka-dlya-kurera-sborshchika-sklada-kak-oformit-2026">Медкнижка для курьера, сборщика и склада: где нужна и как оформить</a></li>
+          <li><a href="https://dohodkin.ru/faq">Частые вопросы о работе, выплатах и налогах</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Удалённая подработка из дома без опыта</h3>
+        <ul>
+          <li><a href="https://dohodkin.ru/operator-koll-centra">Работа оператором колл-центра</a> · <a href="https://dohodkin.ru/tools/kalkulyator-operatora">Калькулятор оператора</a></li>
+          <li><a href="https://dohodkin.ru/repetitor">Работа онлайн-репетитором</a> · <a href="https://dohodkin.ru/companies/tetrika">Вакансии преподавателя в Тетрике</a></li>
+          <li><a href="https://dohodkin.ru/companies/onecta">Работа оператором на дому в Onecta (Онекта)</a></li>
+          <li><a href="https://dohodkin.ru/blog/udalennaya-rabota-na-domu-bez-opyta-12-professiy-skolko-platyat">Удалённая работа на дому без опыта: 12 реальных профессий</a></li>
+          <li><a href="https://dohodkin.ru/blog/podrabotka-na-domu-kotoraya-realno-platit-2026">Подработка на дому, которая реально платит без вложений</a></li>
+          <li><a href="https://dohodkin.ru/blog/tetrika-vakansii-repetitora-skolko-platyat-otzyvy-2026">Тетрика: ставки репетиторов и отзывы</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Бесплатное встраивание калькуляторов на ваш сайт (?embed=1)</h2>
+    <div class="card">
+      <p>Редакции городских порталов, автоблогов и сайтов о карьере могут бесплатно встроить любой из 8 интерактивных калькуляторов Доходкина через стандартный <code>&lt;iframe&gt;</code> с параметром <code>?embed=1</code>:</p>
+      <pre>&lt;iframe src="https://dohodkin.ru/tools/kalkulyator-kurera?embed=1" width="100%" height="640" style="border:0;border-radius:16px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://dohodkin.ru/tools/nalog-samozanyatogo?embed=1" width="100%" height="520" style="border:0;border-radius:16px;" loading="lazy"&gt;&lt;/iframe&gt;</pre>
+    </div>
+
+    <footer>
+      Источник данных: аналитическая редакция <a href="https://dohodkin.ru/">Доходкин (dohodkin.ru)</a> · Методология: <a href="https://dohodkin.ru/metodologiya">dohodkin.ru/metodologiya</a> · Репозиторий открытых данных: <a href="https://github.com/dohodkin/dohodkin.github.io">github.com/dohodkin/dohodkin.github.io</a> · Лицензия CC BY 4.0.
+    </footer>
+
+  </div>
+</body>
+</html>

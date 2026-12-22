@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Такси, доставка на своём авто и вахта 2026–2027: расчёт чистого дохода — Доходкин Open Data</title>
+  <meta name="description" content="Формулы и аналитические обзоры заработка в такси, курьерской доставке на автомобиле и вахтовом методе работы с проживанием в 2026–2027 году.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="canonical" href="https://dohodkin.github.io/taksi-avto-vahta.html">
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; --accent:#1d4ed8; --border:#e2e8f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:40px 20px 72px; }
+    header { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:32px; margin-bottom:28px; }
+    nav.topnav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }
+    nav.topnav a { font-size:13px; font-weight:600; padding:6px 12px; border-radius:999px; background:#eff6ff; color:var(--accent); border:1px solid #bfdbfe; }
+    nav.topnav a.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .badge { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:#dbeafe; padding:4px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { margin:0 0 12px; font-size:clamp(24px,3.2vw,34px); line-height:1.25; }
+    h2 { margin:32px 0 14px; font-size:22px; }
+    p { margin:0 0 14px; color:var(--muted); }
+    a { color:var(--accent); text-decoration:none; font-weight:500; }
+    a:hover { text-decoration:underline; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:10px; font-size:14px; font-weight:600; border:1px solid var(--border); background:#fff; color:var(--text); }
+    .btn-primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); border-radius:16px; }
+    table { width:100%; border-collapse:collapse; min-width:680px; }
+    th, td { text-align:left; padding:14px 16px; border-bottom:1px solid var(--border); vertical-align:top; font-size:14px; }
+    th { background:#f1f5f9; font-weight:600; color:#1e293b; }
+    tr:last-child td { border-bottom:none; }
+    .tier, .sub { display:block; font-size:12px; color:#64748b; font-weight:400; margin-top:2px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:16px; }
+    .card ul { margin:0; padding-left:18px; color:var(--muted); font-size:14px; }
+    .card li { margin-bottom:7px; }
+    pre { background:#0f172a; color:#e2e8f0; padding:14px 16px; border-radius:12px; overflow-x:auto; font-size:13px; }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--border); font-size:13px; color:#64748b; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <nav class="topnav" aria-label="Разделы открытых данных"><a href="/" class="">Индекс 16 городов</a><a href="/warehouses-and-pvz.html" class="">Склады, дарксторы и ПВЗ</a><a href="/taksi-avto-vahta.html" class="active">Такси, авто и вахта</a><a href="/samozanyatost-i-kalkulyatory.html" class="">НПД 4%/6% и калькуляторы</a></nav>
+      <span class="badge">Водители, курьеры и вахта · 2026–2027</span>
+      <h1>Такси, курьерская доставка на авто и вахта 30–60 смен: чистый остаток на руки</h1>
+      <p>Подборка расчётных моделей и проверочных чек-листов <a href="https://dohodkin.ru/">Доходкина</a> для водителей такси, курьеров и вахтовиков с учётом комиссий парков, аренды, топлива и условий проживания.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://dohodkin.ru/tools/kalkulyator-taksi">Калькулятор дохода в такси →</a>
+        <a class="btn" href="https://dohodkin.ru/tools/kalkulyator-vahty">Калькулятор вахты 30–60 смен</a>
+        <a class="btn" href="https://dohodkin.ru/taksi">Раздел «Работа в такси»</a>
+        <a class="btn" href="https://dohodkin.ru/vahta">Раздел «Работа вахтой»</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Работа в такси: комиссии, парки и аренда</h3>
+        <ul>
+          <li><a href="https://dohodkin.ru/blog/rabota-v-taksi">Тематический хаб: Работа в такси</a></li>
+          <li><a href="https://dohodkin.ru/blog/rabota-v-taksi-otzyvy-voditeley-2026">Работа в такси 2026: реальные отзывы водителей о заработке</a></li>
+          <li><a href="https://dohodkin.ru/blog/komissiya-agregatorov-taksi-yandeks-maksim-parki-2026">Комиссия Яндекс Такси, Максим и таксопарков: все вычеты</a></li>
+          <li><a href="https://dohodkin.ru/blog/taksi-maksim-otzyvy-voditeley-2026">Такси Максим: отзывы водителей и работа на своей машине</a></li>
+          <li><a href="https://dohodkin.ru/blog/arenda-avto-pod-taksi-skolko-stoit-i-vygodno-li-rabotat-2026">Аренда авто под такси: сколько стоит и когда окупается</a></li>
+          <li><a href="https://dohodkin.ru/blog/kak-vyyti-v-taksopark-i-podklyuchitsya-k-agregatoram-2026">Как выбрать таксопарк и подключиться без скрытых списаний</a></li>
+          <li><a href="https://dohodkin.ru/blog/kurer-vs-taksist-sravnivaem-dohod-i-grafik-2026">Курьер или таксист: сравнение чистого дохода в час и износа авто</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Курьер на авто, электровело и зимние доплаты</h3>
+        <ul>
+          <li><a href="https://dohodkin.ru/blog/rabota-kurerom">Тематический хаб: Работа курьером</a></li>
+          <li><a href="https://dohodkin.ru/blog/skolko-realno-ostaetsya-kureru-na-avto-posle-benzina-naloga-i-amortizacii">Сколько остаётся автокурьеру после бензина, налога и амортизации</a></li>
+          <li><a href="https://dohodkin.ru/blog/rabota-na-svoem-avto-v-dostavke-otzyvy-voditeley-2026">Работа на своём авто в доставке: отзывы водителей</a></li>
+          <li><a href="https://dohodkin.ru/blog/rabota-voditelem-kurerom-na-avto-skolko-platyat-i-kak-ustroitsya-2026">Водитель-курьер на легковом автомобиле: тарифы и смены</a></li>
+          <li><a href="https://dohodkin.ru/blog/rabota-kurerom-na-elektrovelosipede-skolko-zarabatyvaet-i-nuzhny-li-prava-2026">Курьер на электровелосипеде: доход и нужны ли права</a></li>
+          <li><a href="https://dohodkin.ru/blog/kurer-v-plohuyu-pogodu-doplaty-dozhd-sneg-moroz">Доплаты курьерам за снег, мороз и непогоду</a></li>
+          <li><a href="https://dohodkin.ru/blog/yandeks-eda-kurer-pervaya-nedelya-shtrafy-2026">Первая неделя курьера Яндекс Еды: обязанности и штрафы</a></li>
+          <li><a href="https://dohodkin.ru/blog/dostavista-otzyvy-kurerov-stavki-kak-podklyuchitsya-2026">Достависта: разовые заказы, ставки и отзывы курьеров</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Работа вахтой с проживанием</h3>
+        <ul>
+          <li><a href="https://dohodkin.ru/blog/rabota-vahtoy">Тематический хаб: Работа вахтой</a></li>
+          <li><a href="https://dohodkin.ru/blog/rabota-vahtoy-skolko-platyat-i-kak-ustroitsya-2026">Работа вахтой 2026: реальные ставки и устройство</a></li>
+          <li><a href="https://dohodkin.ru/blog/kak-proverit-vakansiyu-na-vahtu-do-poezdki-dogovor-prozhivanie-doroga">Чек-лист проверки вахты до выезда: договор, жильё и билеты</a></li>
+          <li><a href="https://dohodkin.ru/blog/rabota-vahtoy-dlya-zhenshchin-skolko-platyat-i-kak-ustroitsya-2026">Работа вахтой для женщин с проживанием и питанием</a></li>
+          <li><a href="https://dohodkin.ru/blog/vahta-dlya-muzhchin-s-prozhivaniem-skolko-platyat-i-kak-uehat-2026">Вахта для мужчин с проживанием: направления и ставки</a></li>
+          <li><a href="https://dohodkin.ru/blog/vahta-na-skladah-marketpleysov-ozon-wildberries-2026">Вахта на складах Ozon и Wildberries</a></li>
+          <li><a href="https://dohodkin.ru/blog/vahtoviy-metod-raboty-chto-eto-grafiki-oplata-2026">Вахтовый метод по ТК РФ: графики и межвахтовый отдых</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      Источник данных: аналитическая редакция <a href="https://dohodkin.ru/">Доходкин (dohodkin.ru)</a> · Методология: <a href="https://dohodkin.ru/metodologiya">dohodkin.ru/metodologiya</a> · Репозиторий открытых данных: <a href="https://github.com/dohodkin/dohodkin.github.io">github.com/dohodkin/dohodkin.github.io</a> · Лицензия CC BY 4.0.
+    </footer>
+
+  </div>
+</body>
+</html>
