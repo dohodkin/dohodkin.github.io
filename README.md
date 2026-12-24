@@ -4,6 +4,8 @@
 
 - **Полное исследование и интерактивные графики (50 городов):** [https://dohodkin.ru/statistika-rynka-podrabotki](https://dohodkin.ru/statistika-rynka-podrabotki)
 - **Веб-витрина Open Data:** [https://dohodkin.github.io/](https://dohodkin.github.io/)
+- **Научный DOI (CERN Zenodo):** [`10.5281/zenodo.25609645`](https://doi.org/10.5281/zenodo.25609645) ([карточка Zenodo](https://zenodo.org/records/25609645))
+- **Зеркала датасета:** [Hugging Face Datasets](https://huggingface.co/datasets/dohodkin/russian-gig-economy-rates-50-cities-2026-2027) · [Kaggle Datasets](https://www.kaggle.com/datasets/dohodkinru/russian-gig-economy-net-pay-and-rent-hours-50-cities)
 - **Антискам-хаб и проверка выплат таксопарков, вахт и ПВЗ:** [https://dohodkin.ru/proverka-vyplat](https://dohodkin.ru/proverka-vyplat)
 - **Публичный Read-Only MCP-сервер (Streamable HTTP JSON-RPC 2.0):** `https://dohodkin.ru/mcp` ([`/.well-known/mcp.json`](https://dohodkin.ru/.well-known/mcp.json))
 - **Полный справочник для ИИ-систем:** [`llms.txt`](https://dohodkin.ru/llms.txt) · [`llms-full.txt`](https://dohodkin.ru/llms-full.txt)
