@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка выплат, 14 прямых гайдов подключения, полевые инструменты и MCP — Доходкин Open Data</title>
+  <meta name="description" content="Справочник прямых условий подключения курьеров, сборщиков, складов и такси без посредников, антискам-проверка выплат, 8 полевых микро-инструментов и публичный MCP-сервер dohodkin.ru.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="canonical" href="https://dohodkin.github.io/proverka-vyplat-i-instrumenty.html">
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; --accent:#1d4ed8; --border:#e2e8f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:40px 20px 72px; }
+    header { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:32px; margin-bottom:28px; }
+    nav.topnav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }
+    nav.topnav a { font-size:13px; font-weight:600; padding:6px 12px; border-radius:999px; background:#eff6ff; color:var(--accent); border:1px solid #bfdbfe; text-decoration:none; }
+    nav.topnav a.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .badge { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:#dbeafe; padding:4px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { margin:0 0 12px; font-size:clamp(24px,3.2vw,34px); line-height:1.25; }
+    h2 { margin:32px 0 14px; font-size:22px; }
+    p { margin:0 0 14px; color:var(--muted); }
+    a { color:var(--accent); text-decoration:none; font-weight:500; }
+    a:hover { text-decoration:underline; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h3 { margin:0 0 10px; font-size:16px; }
+    .card ul { margin:0; padding-left:18px; color:var(--muted); font-size:14px; }
+    .card li { margin-bottom:8px; }
+    .sub { display:block; font-size:12px; color:#64748b; font-weight:400; }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--border); font-size:13px; color:#64748b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <nav class="topnav" aria-label="Разделы открытых данных"><a href="/" class="">Индекс 50 городов</a><a href="/warehouses-and-pvz.html" class="">Склады, дарксторы и ПВЗ</a><a href="/taksi-avto-vahta.html" class="">Такси, авто и вахта</a><a href="/samozanyatost-i-kalkulyatory.html" class="">НПД 4%/6% и калькуляторы</a><a href="/proverka-vyplat-i-instrumenty.html" class="active">Антискам, 14 гайдов и MCP</a></nav>
+      <span class="badge">Open Data &amp; Agentic Web · Обновлено 24 декабря 2026</span>
+      <h1>Антискам-проверка выплат, 14 прямых путеводителей и полевые микро-инструменты</h1>
+      <p>Навигатор прямых анкет без кадровых агентств-прокладок, открытый хаб проверки выплат <a href="https://dohodkin.ru/proverka-vyplat">dohodkin.ru/proverka-vyplat</a> и машиночитаемые интерфейсы ставок (<code>/llms-full.txt</code> и публичный MCP-сервер <code>https://dohodkin.ru/mcp</code>).</p>
+    </header>
+
+    <h2>1. Антискам-хаб и 8 полевых микро-инструментов исполнителя</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Защита дохода и проверка договоров</h3>
+        <ul>
+          <li><a href="https://dohodkin.ru/proverka-vyplat">Проверка выплат, таксопарков, вахт и ПВЗ (антискам-сканер + отзывы)</a></li>
+          <li><a href="https://dohodkin.ru/tools/antiskam-vahty-i-taksoparka">Антискам-проверщик вахты и таксопарка (12 красных флагов)</a></li>
+          <li><a href="https://dohodkin.ru/tools/stoit-li-brat-zakaz">Симулятор заказа «Стоит ли брать заказ» (расчёт пустого возврата)</a></li>
+          <li><a href="https://dohodkin.ru/tools/zaschita-vyplat-samozanyatogo">Защита выплат самозанятого при удержаниях ФССП (ст. 99 ФЗ-229)</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Лимиты ФНС, ЕАЭС/патент, подростки и техника</h3>
+        <ul>
+          <li><a href="https://dohodkin.ru/tools/limit-samozanyatogo-2-4-mln">Контроль годового лимита самозанятого 2,4 млн ₽</a></li>
+          <li><a href="https://dohodkin.ru/tools/rabota-sng-eaes-patent">Работа для граждан ЕАЭС и СНГ: патент и региональные ограничения</a></li>
+          <li><a href="https://dohodkin.ru/tools/podrabotka-s-14-17-let">Подработка с 14 до 17 лет по ТК РФ + печать согласия родителей</a></li>
+          <li><a href="https://dohodkin.ru/tools/zimniy-elektrovelosiped-kurera">Зимний электровелосипед курьера: аренда против покупки и 2 АКБ</a></li>
+          <li><a href="https://dohodkin.ru/tools/zarabotat-k-sroku">Обратный планировщик «Заработать к сроку»</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>2. Все 14 редакционных путеводителей по прямому подключению</h2>
+    <div class="card">
+      <ul>
+        <li><a href="https://dohodkin.ru/vacancies/rabotnik-yandex-smena-vse-goroda">Партнёр сервиса «Яндекс Смена»</a> <span class="sub">Разовые задания без графика · Фикс указан в карточке задания</span></li>
+<li><a href="https://dohodkin.ru/vacancies/kurer-yandex-lavka-vse-goroda">Курьер у партнёра Яндекс Лавки</a> <span class="sub">Слоты от ближайшего даркстора · По условиям слота и города</span></li>
+<li><a href="https://dohodkin.ru/vacancies/operator-sklada-ozon-pampadu">Оператор склада Ozon</a> <span class="sub">Дневные и ночные смены · Еженедельные или штатные выплаты по площадке</span></li>
+<li><a href="https://dohodkin.ru/vacancies/kladovshchik-yandex-lavka-pampadu">Кладовщик у партнёра Яндекс Лавки</a> <span class="sub">Смены внутри даркстора (07–16 / 15–00) · Выплаты 2 раза в месяц + доплаты</span></li>
+<li><a href="https://dohodkin.ru/vacancies/kurer-yandex-eda-vse-goroda">Курьер у партнёра Яндекс Еды</a> <span class="sub">Плановые и свободные слоты · Оплата за заказы, километраж и коэффициенты спроса</span></li>
+<li><a href="https://dohodkin.ru/vacancies/kurer-kuper-vse-goroda">Курьер-партнёр сервиса Купер</a> <span class="sub">Свободный выбор смен по районам · Оплата за каждый заказ + доплаты за вес и расстояние</span></li>
+<li><a href="https://dohodkin.ru/vacancies/sborshchik-kuper-vse-goroda">Сборщик заказов в Купер</a> <span class="sub">Смены в тёплом торговом зале · Попозиционная оплата за собранные товары + бонусы</span></li>
+<li><a href="https://dohodkin.ru/vacancies/sborshchik-zakazov-vkusvill-vse-goroda">Сборщик интернет-заказов во ВкусВилл</a> <span class="sub">Сменный график в дарксторе (2/2, 3/3, 5/2) · Фикс за часы + сдельная оплата за каждую позицию</span></li>
+<li><a href="https://dohodkin.ru/vacancies/kladovshchik-vahta-yandex-market-moskva">Кладовщик на склад Яндекс Маркета (смены и вахта)</a> <span class="sub">Сменный график или вахта с проживанием · Часовая ставка + сдельная премия за выработку</span></li>
+<li><a href="https://dohodkin.ru/vacancies/voditel-yandex-taksi">Водитель-партнёр сервиса Яндекс Такси</a> <span class="sub">Свободный выход на линию 24/7 · Выручка с поездок за вычетом комиссии сервиса и расходов на авто</span></li>
+<li><a href="https://dohodkin.ru/vacancies/kurer-dostavista-vse-goroda">Курьер-партнёр сервиса Достависта</a> <span class="sub">Свободная лента заказов без слотов и штрафов · Цена видна в карточке каждого заказа заранее</span></li>
+<li><a href="https://dohodkin.ru/vacancies/administrator-zaryad-moskva">Сотрудник магазина «Заряд от Магнита» (Москва)</a> <span class="sub">Штатные смены 2/2 или гибкие графики · Окладная часовая ставка + ежемесячные премии магазина</span></li>
+<li><a href="https://dohodkin.ru/vacancies/mobilniy-bankir-alfa-moskva">Выездной представитель (мобильный банкир) Альфа-Банка</a> <span class="sub">Разъездная работа с клиентами (5/2 или 2/2) · Фиксированная часть + бонусы за каждую встречу и активацию</span></li>
+<li><a href="https://dohodkin.ru/vacancies/operator-onecta">Удалённый оператор контакт-центра Onecta</a> <span class="sub">Работа из дома за ПК с гарнитурой · Почасовая ставка за время на линии + премия за качество</span></li>
+      </ul>
+    </div>
+
+    <h2>3. Протоколы для ИИ-систем и исследователей (GEO / MCP / Markdown)</h2>
+    <div class="card">
+      <ul>
+        <li><a href="https://dohodkin.ru/llms.txt">Краткий индекс для языковых моделей (llms.txt)</a> · <a href="https://dohodkin.ru/llms-full.txt">Полный справочник ставок 50 городов (llms-full.txt)</a></li>
+        <li><a href="https://dohodkin.ru/.well-known/mcp.json">Манифест публичного Read-Only MCP-сервера (/.well-known/mcp.json → https://dohodkin.ru/mcp)</a></li>
+        <li><a href="https://dohodkin.ru/.well-known/agent-card.json">Agent Card A2A (/.well-known/agent-card.json)</a> · <a href="https://t.me/dohodkinbot">Telegram-радар ставок и налогов НПД (@dohodkinbot)</a></li>
+      </ul>
+    </div>
+
+    <footer>
+      Источник данных: <a href="https://dohodkin.ru/">Доходкин (dohodkin.ru)</a> · Методология: <a href="https://dohodkin.ru/metodologiya">dohodkin.ru/metodologiya</a> · Лицензия CC BY 4.0.
+    </footer>
+  </div>
+</body>
+</html>
